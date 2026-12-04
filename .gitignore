@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+
+# Qdrant local database
+memory/qdrant_data/
+
+# Logs
+logs/*.log
+!logs/guard_events.log
